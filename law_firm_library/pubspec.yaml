@@ -1,0 +1,29 @@
+name: law_firm_library
+description: Offline Kenyan Laws & Right to Be Forgotten Library
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # ADD THIS LINE BELOW
+  share_plus: ^12.0.1
+  url_launcher: ^6.3.1
+  cupertino_icons: ^1.0.8
+  file_picker: ^8.1.0  # <--- Add this here
+  flutter_markdown: ^0.7.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/laws/
+    - assets/legal/

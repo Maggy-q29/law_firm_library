@@ -1,0 +1,80 @@
+{
+  "legal_library_index": [
+    {
+      "id": "constitution_kenya.json",
+      "document_title": "THE CONSTITUTION OF KENYA",
+      "metadata": {
+        "promulgated": "2010",
+        "status": "Supreme Law"
+      },
+      "relevant_articles": [
+        { "id": "1", "title": "Sovereignty of the people" },
+        { "id": "2", "title": "Supremacy of this Constitution" },
+        { "id": "31", "title": "Right to Privacy" },
+        { "id": "35", "title": "Access to Information" },
+        { "id": "53", "title": "Children's Rights" }
+      ]
+    },
+    {
+      "id": "dpa_2019.json",
+      "document_title": "THE DATA PROTECTION ACT",
+      "metadata": {
+        "cap_number": "411C",
+        "commencement_date": "25 November 2019"
+      },
+      "parts": [
+        { "part_number": "I", "title": "PRELIMINARY" },
+        { "part_number": "II", "title": "OFFICE OF THE DATA COMMISSIONER" },
+        { "part_number": "IV", "title": "PRINCIPLES AND OBLIGATIONS" },
+        { "part_number": "XI", "title": "OFFENCES AND PENALTIES" }
+      ]
+    },
+    {
+      "id": "dpa_general_regs.json",
+      "document_title": "DPA (GENERAL) REGULATIONS",
+      "metadata": {
+        "legal_notice_number": "263 of 2021",
+        "commenced_date": "14 January 2022"
+      },
+      "parts": [
+        { "part_number": "II", "title": "RIGHTS OF A DATA SUBJECT" },
+        { "part_number": "III", "title": "COMMERCIAL USE OF DATA" },
+        { "part_number": "VI", "title": "DATA BREACH NOTIFICATIONS" }
+      ]
+    },
+    {
+      "id": "dpa_complaints_regs.json",
+      "document_title": "DPA (COMPLAINTS & ENFORCEMENT) REGS",
+      "metadata": {
+        "legal_notice_number": "264 of 2021"
+      },
+      "parts": [
+        { "part_number": "II", "title": "LODGING A COMPLAINT" },
+        { "part_number": "III", "title": "ENFORCEMENT & PENALTIES" }
+      ]
+    },
+    {
+      "id": "children_act.json",
+      "document_title": "THE CHILDREN ACT",
+      "metadata": {
+        "cap_number": "141",
+        "revision_date": "2022"
+      },
+      "parts": [
+        { "part_number": "II", "title": "SAFEGUARDS FOR RIGHTS" },
+        { "part_number": "III", "title": "PARENTAL RESPONSIBILITY" }
+      ]
+    },
+    {
+      "id": "cybercrimes_act.json",
+      "document_title": "COMPUTER MISUSE & CYBERCRIMES ACT",
+      "metadata": {
+        "cap_number": "79C"
+      },
+      "parts": [
+        { "part_number": "III", "title": "CYBER OFFENCES" },
+        { "part_number": "VI", "title": "JURISDICTION" }
+      ]
+    }
+  ]
+}
